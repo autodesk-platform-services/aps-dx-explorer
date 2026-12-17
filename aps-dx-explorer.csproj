@@ -9,6 +9,7 @@
   <ItemGroup>
     <PackageReference Include="Autodesk.Authentication" Version="1.0.0" />
     <PackageReference Include="Autodesk.SdkManager" Version="1.0.0" />
+    <PackageReference Include="System.Text.Json" Version="6.0.11" />
   </ItemGroup>
 
 </Project>
